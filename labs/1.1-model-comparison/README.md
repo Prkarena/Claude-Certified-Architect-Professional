@@ -29,6 +29,8 @@ product_question    0.95s  in=75   out=3   cost=$0.000180  | Does the blue jacke
 ```
 
 ## What to notice
+- `out` may be higher than shown if the model decides to think first. Thinking tokens are billed as
+  output. The script sets low effort so the model usually skips thinking on simple tasks (Lesson 1.2).
 - Both models give the **same labels** on this simple task.
 - The small model is about **2x faster** and about **20x cheaper** per request here.
 - So for ShopNest's job A (classification), the small model is the right pick, **as long as** it keeps

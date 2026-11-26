@@ -13,12 +13,12 @@ Do them in order. Each takes about 1 hour. Lessons marked ⬜ are not written ye
 | # | Lesson | Official exam objective | Status |
 |---|---|---|---|
 | 1.1 | [What an LLM is, Claude models, choosing one](1.1-claude-models-and-selection.md) | Select appropriate Claude models based on trade-offs | ✅ |
-| 1.2 | The Messages API: roles, system prompt, tokens, parameters | Foundation for all D2 objectives | ⬜ |
-| 1.3 | Prompting techniques: zero-shot, few-shot, chain-of-thought | Apply prompt engineering techniques (zero-shot, few-shot, chain-of-thought) | ⬜ |
-| 1.4 | System prompts, templates and guardrails | Design system prompts, templates, and guardrails | ⬜ |
-| 1.5 | Context windows and token management | Optimize context windows and manage token usage | ⬜ |
-| 1.6 | Prompt reuse: caching, modular prompts, Skills | Implement prompt reuse strategies (caching, modular prompts, Skills) | ⬜ |
-| 1.R | Domain 2 review quiz | All Domain 2 objectives | ⬜ |
+| 1.2 | [The Messages API: roles, system prompt, tokens, parameters](1.2-messages-api.md) | Foundation for all D2 objectives | ✅ |
+| 1.3 | [Prompting techniques: zero-shot, few-shot, chain-of-thought](1.3-prompting-techniques.md) | Apply prompt engineering techniques (zero-shot, few-shot, chain-of-thought) | ✅ |
+| 1.4 | [System prompts, templates and guardrails](1.4-system-prompts-guardrails.md) | Design system prompts, templates, and guardrails | ✅ |
+| 1.5 | [Context windows and token management](1.5-context-and-tokens.md) | Optimize context windows and manage token usage | ✅ |
+| 1.6 | [Prompt reuse: caching, modular prompts, Skills](1.6-prompt-reuse-caching-skills.md) | Implement prompt reuse strategies (caching, modular prompts, Skills) | ✅ |
+| 1.R | [Domain 2 review quiz](1.R-review-quiz.md) | All Domain 2 objectives | ✅ |
 
 ## When you finish
 Take the review quiz at the end of this phase. Write every wrong answer and its trap name in

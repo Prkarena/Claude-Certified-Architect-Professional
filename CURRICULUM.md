@@ -64,7 +64,7 @@ flowchart LR
 ---
 
 ## Lesson plan
-Status: ✅ done, ⬜ not started. "Obj" quotes the official objective each lesson covers.
+Status: ✅ written, ⬜ not written yet. Track your own progress in `my-notes.md`. "Obj" quotes the official objective each lesson covers.
 Every official objective is covered by at least one lesson. Each phase ends with a review quiz
 (about 15 mixed questions for that domain).
 
@@ -75,12 +75,12 @@ Folder and overview: [lessons/1-domain2-models-prompting/](lessons/1-domain2-mod
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
 | 1.1 | [What an LLM is, Claude models, choosing one](lessons/1-domain2-models-prompting/1.1-claude-models-and-selection.md) | Select appropriate Claude models based on trade-offs | ✅ |
-| 1.2 | The Messages API: roles, system prompt, tokens, parameters | Foundation for all D2 objectives | ⬜ |
-| 1.3 | Prompting techniques: zero-shot, few-shot, chain-of-thought | Apply prompt engineering techniques | ⬜ |
-| 1.4 | System prompts, templates and guardrails | Design system prompts, templates, and guardrails | ⬜ |
-| 1.5 | Context windows and token management | Optimize context windows and manage token usage | ⬜ |
-| 1.6 | Prompt reuse: caching, modular prompts, Skills | Implement prompt reuse strategies | ⬜ |
-| 1.R | Domain 2 review quiz | all D2 | ⬜ |
+| 1.2 | [The Messages API: roles, system prompt, tokens, parameters](lessons/1-domain2-models-prompting/1.2-messages-api.md) | Foundation for all D2 objectives | ✅ |
+| 1.3 | [Prompting techniques: zero-shot, few-shot, chain-of-thought](lessons/1-domain2-models-prompting/1.3-prompting-techniques.md) | Apply prompt engineering techniques | ✅ |
+| 1.4 | [System prompts, templates and guardrails](lessons/1-domain2-models-prompting/1.4-system-prompts-guardrails.md) | Design system prompts, templates, and guardrails | ✅ |
+| 1.5 | [Context windows and token management](lessons/1-domain2-models-prompting/1.5-context-and-tokens.md) | Optimize context windows and manage token usage | ✅ |
+| 1.6 | [Prompt reuse: caching, modular prompts, Skills](lessons/1-domain2-models-prompting/1.6-prompt-reuse-caching-skills.md) | Implement prompt reuse strategies | ✅ |
+| 1.R | [Domain 2 review quiz](lessons/1-domain2-models-prompting/1.R-review-quiz.md) | all D2 | ✅ |
 
 ### Phase 2: Domain 3, Integration (19%)
 Folder and overview: [lessons/2-domain3-integration/](lessons/2-domain3-integration/README.md)

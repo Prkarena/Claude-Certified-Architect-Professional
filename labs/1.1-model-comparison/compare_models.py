@@ -37,7 +37,11 @@ for model, (price_in, price_out) in MODELS.items():
         start = time.perf_counter()
         response = client.messages.create(
             model=model,
-            max_tokens=10,
+            # Current models always think before answering, and thinking counts
+            # toward max_tokens, so leave headroom even for a one-word answer.
+            max_tokens=1024,
+            # Low effort: a simple task, so we want speed and few tokens.
+            output_config={"effort": "low"},
             system=SYSTEM,
             messages=[{"role": "user", "content": ticket}],
         )
@@ -45,7 +49,8 @@ for model, (price_in, price_out) in MODELS.items():
 
         usage = response.usage
         cost = (usage.input_tokens * price_in + usage.output_tokens * price_out) / 1_000_000
-        label = response.content[0].text.strip()
+        # The response may start with thinking blocks, so find the text block by type.
+        label = next(b.text for b in response.content if b.type == "text").strip()
         print(
             f"{label:<18} {seconds:5.2f}s  in={usage.input_tokens:<4} "
             f"out={usage.output_tokens:<3} cost=${cost:.6f}  | {ticket[:45]}"
