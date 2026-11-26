@@ -1,0 +1,28 @@
+# Learn Claude Solution Architecture (CCAR-P Prep), Step by Step
+
+A free, read-in-order course for the **Claude Certified Architect – Professional (CCAR-P)** exam.
+It assumes no prior experience with Claude or LLMs.
+
+Every lesson has:
+- plain-language concepts
+- a **real-world scenario** at a fictional company, with numbers
+- a **worked solution** showing how an architect reasons through the trade-offs
+- optional runnable Python labs
+- original **exam-style questions** with explained answers
+
+## Start here
+1. Read [lessons/00-start-here.md](lessons/00-start-here.md).
+2. Follow the lesson list in [CURRICULUM.md](CURRICULUM.md).
+
+## Repo layout
+```
+lessons/     one markdown file per lesson, numbered in study order
+labs/        small Python programs that go with some lessons
+CURRICULUM.md  plan, exam facts, progress
+```
+
+## Disclaimer
+This is an independent study resource, not affiliated with Anthropic. Practice questions are original
+and are not taken from the real exam. Always check the official
+[CCAR-P exam guide](https://github.com/sarveshtalele/claude-architect-exam-guide/tree/main/professional)
+and [Claude docs](https://docs.claude.com) for the latest details.
