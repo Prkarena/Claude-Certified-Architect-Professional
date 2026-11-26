@@ -71,7 +71,7 @@ Every official objective is covered by at least one lesson. Each phase ends with
 Start with [lessons/0-start-here.md](lessons/0-start-here.md).
 
 ### Phase 1: Domain 2, Claude Models, Prompting & Context Engineering (13%)
-Folder: `lessons/1-domain2-models-prompting/`
+Folder and overview: [lessons/1-domain2-models-prompting/](lessons/1-domain2-models-prompting/README.md)
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
 | 1.1 | [What an LLM is, Claude models, choosing one](lessons/1-domain2-models-prompting/1.1-claude-models-and-selection.md) | Select appropriate Claude models based on trade-offs | ✅ |
@@ -83,7 +83,7 @@ Folder: `lessons/1-domain2-models-prompting/`
 | 1.R | Domain 2 review quiz | all D2 | ⬜ |
 
 ### Phase 2: Domain 3, Integration (19%)
-Folder: `lessons/2-domain3-integration/`
+Folder and overview: [lessons/2-domain3-integration/](lessons/2-domain3-integration/README.md)
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
 | 2.1 | Tool use fundamentals: how Claude calls functions | Foundation for all D3 objectives | ⬜ |
@@ -98,7 +98,7 @@ Folder: `lessons/2-domain3-integration/`
 | 2.R | Domain 3 review quiz | all D3 | ⬜ |
 
 ### Phase 3: Domain 1, Solution Design & Architecture (17%)
-Folder: `lessons/3-domain1-solution-design/`
+Folder and overview: [lessons/3-domain1-solution-design/](lessons/3-domain1-solution-design/README.md)
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
 | 3.1 | From business problem to AI solution; business value pillars | Translate business problems; align to value pillars (efficiency, transformation, productivity, cost, SLAs) | ⬜ |
@@ -109,7 +109,7 @@ Folder: `lessons/3-domain1-solution-design/`
 | 3.R | Domain 1 review quiz | all D1 | ⬜ |
 
 ### Phase 4: Domain 4, Evaluation, Testing & Optimization (16%)
-Folder: `lessons/4-domain4-evaluation/`
+Folder and overview: [lessons/4-domain4-evaluation/](lessons/4-domain4-evaluation/README.md)
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
 | 4.1 | Evaluation metrics: accuracy, latency, cost, safety, security | Define evaluation metrics | ⬜ |
@@ -121,7 +121,7 @@ Folder: `lessons/4-domain4-evaluation/`
 | 4.R | Domain 4 review quiz | all D4 | ⬜ |
 
 ### Phase 5: Domain 5, Governance, Safety & Risk Management (14%)
-Folder: `lessons/5-domain5-governance/`
+Folder and overview: [lessons/5-domain5-governance/](lessons/5-domain5-governance/README.md)
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
 | 5.1 | Risks, limitations and failure modes of LLM systems | Identify risks, limitations, and failure modes | ⬜ |
@@ -132,7 +132,7 @@ Folder: `lessons/5-domain5-governance/`
 | 5.R | Domain 5 review quiz | all D5 | ⬜ |
 
 ### Phase 6: Domain 6, Stakeholder Communication & Lifecycle Management (14%)
-Folder: `lessons/6-domain6-stakeholders-lifecycle/`
+Folder and overview: [lessons/6-domain6-stakeholders-lifecycle/](lessons/6-domain6-stakeholders-lifecycle/README.md)
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
 | 6.1 | Structured discovery and requirement gathering | Conduct structured discovery | ⬜ |
@@ -143,7 +143,7 @@ Folder: `lessons/6-domain6-stakeholders-lifecycle/`
 | 6.R | Domain 6 review quiz | all D6 | ⬜ |
 
 ### Phase 7: Domain 7, Developer Productivity & Operational Enablement (7%)
-Folder: `lessons/7-domain7-dev-productivity/`
+Folder and overview: [lessons/7-domain7-dev-productivity/](lessons/7-domain7-dev-productivity/README.md)
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
 | 7.1 | Configuring Claude Code for teams | Configure Claude tools and environments for teams | ⬜ |
@@ -152,7 +152,7 @@ Folder: `lessons/7-domain7-dev-productivity/`
 | 7.R | Domain 7 review quiz | all D7 | ⬜ |
 
 ### Phase 8: Put it all together
-Folder: `lessons/8-final/`
+Folder and overview: [lessons/8-final/](lessons/8-final/README.md)
 | # | Lesson | Status |
 |---|---|---|
 | 8.1 | Capstone case study, part 1: discovery and design | ⬜ |

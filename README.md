@@ -12,6 +12,7 @@ Every lesson has:
 
 ## Start here
 1. Read [lessons/0-start-here.md](lessons/0-start-here.md).
+   Each domain has its own folder with a README overview: start with [Phase 1](lessons/1-domain2-models-prompting/README.md).
 2. Follow the lesson list in [CURRICULUM.md](CURRICULUM.md).
 
 The course goes **one exam domain at a time**, base topics first:
