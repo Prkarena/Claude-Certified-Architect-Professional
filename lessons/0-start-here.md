@@ -1,4 +1,4 @@
-# Lesson 00: How to Use This Course
+# Lesson 0: How to Use This Course
 
 ## Who this is for
 You want to pass CCAR-P, and you may be starting from zero. That's fine. Every term is explained
@@ -39,4 +39,4 @@ learn by reading alone.
 Read the "How to think on this exam" section in [CURRICULUM.md](../CURRICULUM.md). Every lesson
 comes back to those rules.
 
-Next: [Lesson 01](01-claude-models-and-selection.md)
+Next: [Lesson 1.1](1-domain2-models-prompting/1.1-claude-models-and-selection.md)

@@ -11,12 +11,17 @@ Every lesson has:
 - original **exam-style questions** with explained answers
 
 ## Start here
-1. Read [lessons/00-start-here.md](lessons/00-start-here.md).
+1. Read [lessons/0-start-here.md](lessons/0-start-here.md).
 2. Follow the lesson list in [CURRICULUM.md](CURRICULUM.md).
+
+The course goes **one exam domain at a time**, base topics first:
+Domain 2 (models and prompting), then 3 (integration), 1 (solution design), 4 (evaluation),
+5 (governance), 6 (stakeholders and lifecycle), 7 (developer productivity), then a capstone and mock exams.
+[CURRICULUM.md](CURRICULUM.md) explains why.
 
 ## Repo layout
 ```
-lessons/     one markdown file per lesson, numbered in study order
+lessons/     one folder per domain (phase), one markdown file per lesson, numbered in study order
 labs/        small Python programs that go with some lessons
 CURRICULUM.md  plan, exam facts, progress
 ```

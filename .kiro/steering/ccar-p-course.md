@@ -15,7 +15,16 @@ This workspace is a shareable, self-study course for the **Claude Certified Arch
 A Git repo that anyone can clone and learn from **just by reading, in order**. No prior knowledge assumed. No dependence on chat history.
 
 ## Rules for every lesson
-Each lesson file lives at `lessons/NN-short-name.md` and has these sections, in this order:
+We learn **domain by domain**, in dependency order (base first), not in the exam's 1-7 numbering:
+Phase 1 = D2 Models & Prompting, Phase 2 = D3 Integration, Phase 3 = D1 Solution Design,
+Phase 4 = D4 Evaluation, Phase 5 = D5 Governance, Phase 6 = D6 Stakeholders & Lifecycle,
+Phase 7 = D7 Dev Productivity, Phase 8 = capstone and mocks. Do not start a new phase until the
+previous phase's lessons and review quiz are done. Each lesson covers one official objective.
+
+Each lesson file lives at `lessons/<phase>-domain<D>-<name>/<phase>.<n>-short-name.md`
+(e.g. `lessons/1-domain2-models-prompting/1.1-claude-models-and-selection.md`); its lab, if any, at
+`labs/<phase>.<n>-short-name/`. The title states the lesson number and domain, e.g.
+`# Lesson 1.1 (Domain 2): ...`. Each lesson has these sections, in this order:
 1. **Goal and exam mapping**: what you'll learn, which domain/objective from the official guide it covers.
 2. **Concepts in plain language**: short explanations, define every term the first time it appears, small diagrams (mermaid) where they help.
 3. **Real-world scenario**: a concrete company problem (named fictional company, real numbers like tokens, latency, cost, users).
