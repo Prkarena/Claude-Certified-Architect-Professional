@@ -1,7 +1,7 @@
 # Lesson 0: How to Use This Course
 
 ## Who this is for
-You want to pass CCAR-P, and you may be starting from zero. That's fine. Every term is explained
+You want to pass CCAR-P (Claude Certified Architect – Professional), and you may be starting from zero. That's fine. Every term is explained
 the first time it appears.
 
 ## What the exam tests
@@ -26,7 +26,7 @@ The labs let you see real behaviour. They are optional; each lab shows its expec
 learn by reading alone.
 
 1. Install Python 3.10 or newer.
-2. Create an API key at [console.anthropic.com](https://console.anthropic.com) (paid usage; labs cost cents).
+2. Create an API (Application Programming Interface) key at [console.anthropic.com](https://console.anthropic.com) (paid usage; labs cost cents).
 3. In a terminal:
    ```bash
    python -m venv .venv
@@ -38,5 +38,20 @@ learn by reading alone.
 ## The 6 rules
 Read the "How to think on this exam" section in [CURRICULUM.md](../CURRICULUM.md). Every lesson
 comes back to those rules.
+
+
+
+
+
+
+---
+
+## 9. Abbreviations used in this lesson
+| Short form | Full form | What it means |
+|---|---|---|
+| **API** | Application Programming Interface | A defined way for one program to call another. Your code calls Claude through the Claude API. |
+| **CCAR-P** | Claude Certified Architect – Professional | The Anthropic certification this course prepares you for. |
+
+All terms: [GLOSSARY.md](../GLOSSARY.md)
 
 Next: [Lesson 1.1](1-domain2-models-prompting/1.1-claude-models-and-selection.md)

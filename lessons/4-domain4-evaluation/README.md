@@ -3,7 +3,7 @@
 **Exam weight:** 16% (about 10 of 63 questions)
 
 ## What this phase is about
-How you prove a system works and keep it working: metrics, eval datasets, A/B tests, diagnosing failures, and cutting cost and latency without losing quality.
+How you prove a system works and keep it working: metrics, eval datasets, A/B (two-version comparison) tests, diagnosing failures, and cutting cost and latency without losing quality.
 
 **Before this phase:** Phases 1 to 3.
 
@@ -25,4 +25,5 @@ Take the review quiz at the end of this phase. Write every wrong answer and its 
 `my-notes.md`. Aim for 80% or better before moving on.
 
 Previous: [Phase 3: Domain 1, Solution Design & Architecture](../3-domain1-solution-design/README.md)
+
 Next: [Phase 5: Domain 5, Governance, Safety & Risk Management](../5-domain5-governance/README.md)

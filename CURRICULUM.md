@@ -4,7 +4,7 @@ This is the master plan. We learn **one domain at a time**, and the domains are 
 each one builds on the ones before it. Each lesson covers one official objective (sub-domain) and
 takes about **1 hour**.
 
-Built from the official CCAR-P Exam Guide v1.0 (effective July 2026), Section 6.
+Built from the official CCAR-P (Claude Certified Architect – Professional) Exam Guide v1.0 (effective July 2026), Section 6.
 
 ## Exam facts
 | | |
@@ -12,11 +12,11 @@ Built from the official CCAR-P Exam Guide v1.0 (effective July 2026), Section 6.
 | Questions | 63 (multiple-choice and multiple-response) |
 | Time | 120 minutes (about 2 minutes per question) |
 | Pass mark | 720 on a 100 to 1,000 scale |
-| Fee | $175 USD, Pearson VUE |
+| Fee | $175 USD (United States Dollar), Pearson VUE |
 
 ## Why this order (not the exam's 1-to-7 numbering)
 The exam numbers domains 1 to 7, but Domain 1 (Solution Design) assumes you already know models,
-prompts, tools, and RAG. So we learn the building blocks first, then design with them, then measure,
+prompts, tools, and RAG (Retrieval-Augmented Generation). So we learn the building blocks first, then design with them, then measure,
 secure, and operate what we designed.
 
 ```mermaid
@@ -33,13 +33,18 @@ flowchart LR
 | Phase | Domain | Exam weight | ~Questions | Why it comes here |
 |---|---|---|---|---|
 | 1 | D2 Claude Models, Prompting & Context Engineering | 13% | 8 | Vocabulary for everything: models, tokens, prompts, context |
-| 2 | D3 Integration | 19% | 12 | The building blocks: tools, MCP, auth, RAG, observability |
+| 2 | D3 Integration | 19% | 12 | The building blocks: tools, MCP (Model Context Protocol), auth, RAG, observability |
 | 3 | D1 Solution Design & Architecture | 17% | 11 | Needs D2 and D3 to combine blocks into patterns and agents |
 | 4 | D4 Evaluation, Testing & Optimization | 16% | 10 | You can only measure a system once you know how it's built |
-| 5 | D5 Governance, Safety & Risk | 14% | 9 | Guardrails and HITL sit on top of prompts, tools, and evals |
+| 5 | D5 Governance, Safety & Risk | 14% | 9 | Guardrails and HITL (Human-In-The-Loop) sit on top of prompts, tools, and evals |
 | 6 | D6 Stakeholder Communication & Lifecycle | 14% | 9 | Explaining trade-offs needs all the technical knowledge above |
 | 7 | D7 Developer Productivity & Operational Enablement | 7% | 4 | Claude Code for teams reuses MCP, permissions, and debugging |
 | 8 | Capstone and mock exams | all | 63 | Practice the whole exam |
+
+## Writing rule: abbreviations
+Every short form is written with its full form in brackets on first use in each lesson, for example
+"SLA (Service Level Agreement)". Each lesson ends with an **Abbreviations** table, and
+[GLOSSARY.md](GLOSSARY.md) lists every term in the course. Maintained with `tools/abbreviations.py`.
 
 ## How to think on this exam: 6 rules
 1. **Fix the failing component**, not something nearby.
@@ -59,7 +64,7 @@ flowchart LR
 | Over-engineering | Multi-agent or fine-tuning when a simple workflow would do |
 | Capability bloat | Giving an agent many tools or a huge context it doesn't need |
 | Vibes-based evaluation | "It looks good" instead of a measured eval |
-| Compliance afterthought | Handling PII, GDPR, HIPAA at the end instead of in the design |
+| Compliance afterthought | Handling PII (Personally Identifiable Information), GDPR (General Data Protection Regulation), HIPAA (Health Insurance Portability and Accountability Act) at the end instead of in the design |
 
 ---
 
@@ -74,8 +79,8 @@ Start with [lessons/0-start-here.md](lessons/0-start-here.md).
 Folder and overview: [lessons/1-domain2-models-prompting/](lessons/1-domain2-models-prompting/README.md)
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
-| 1.1 | [What an LLM is, Claude models, choosing one](lessons/1-domain2-models-prompting/1.1-claude-models-and-selection.md) | Select appropriate Claude models based on trade-offs | ✅ |
-| 1.2 | [The Messages API: roles, system prompt, tokens, parameters](lessons/1-domain2-models-prompting/1.2-messages-api.md) | Foundation for all D2 objectives | ✅ |
+| 1.1 | [What an LLM (Large Language Model) is, Claude models, choosing one](lessons/1-domain2-models-prompting/1.1-claude-models-and-selection.md) | Select appropriate Claude models based on trade-offs | ✅ |
+| 1.2 | [The Messages API (Application Programming Interface): roles, system prompt, tokens, parameters](lessons/1-domain2-models-prompting/1.2-messages-api.md) | Foundation for all D2 objectives | ✅ |
 | 1.3 | [Prompting techniques: zero-shot, few-shot, chain-of-thought](lessons/1-domain2-models-prompting/1.3-prompting-techniques.md) | Apply prompt engineering techniques | ✅ |
 | 1.4 | [System prompts, templates and guardrails](lessons/1-domain2-models-prompting/1.4-system-prompts-guardrails.md) | Design system prompts, templates, and guardrails | ✅ |
 | 1.5 | [Context windows and token management](lessons/1-domain2-models-prompting/1.5-context-and-tokens.md) | Optimize context windows and manage token usage | ✅ |
@@ -101,7 +106,7 @@ Folder and overview: [lessons/2-domain3-integration/](lessons/2-domain3-integrat
 Folder and overview: [lessons/3-domain1-solution-design/](lessons/3-domain1-solution-design/README.md)
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
-| 3.1 | From business problem to AI solution; business value pillars | Translate business problems; align to value pillars (efficiency, transformation, productivity, cost, SLAs) | ⬜ |
+| 3.1 | From business problem to AI (Artificial Intelligence) solution; business value pillars | Translate business problems; align to value pillars (efficiency, transformation, productivity, cost, SLAs) | ⬜ |
 | 3.2 | End-to-end architecture: input, processing, output, feedback | Design end-to-end architectures with feedback loops | ⬜ |
 | 3.3 | Patterns: augmented LLM, workflows, agents | Select architectural patterns (workflow, agentic, augmented LLM) | ⬜ |
 | 3.4 | Multi-agent systems and orchestration | Design multi-agent systems and orchestration strategies | ⬜ |
@@ -114,7 +119,7 @@ Folder and overview: [lessons/4-domain4-evaluation/](lessons/4-domain4-evaluatio
 |---|---|---|---|
 | 4.1 | Evaluation metrics: accuracy, latency, cost, safety, security | Define evaluation metrics | ⬜ |
 | 4.2 | Eval datasets and mixed test methods (code, LLM-judge, human) | Design evaluation datasets and test frameworks | ⬜ |
-| 4.3 | A/B testing and iterative improvement | Conduct A/B testing and iterative improvements | ⬜ |
+| 4.3 | A/B (two-version comparison) testing and iterative improvement | Conduct A/B testing and iterative improvements | ⬜ |
 | 4.4 | Diagnosing failures: prompt, hallucination, retrieval, model mismatch | Diagnose system issues | ⬜ |
 | 4.5 | Optimizing tokens, latency and cost | Optimize token usage, latency, and cost-performance | ⬜ |
 | 4.6 | Monitoring performance with logs and observability tools | Monitor system performance | ⬜ |
@@ -127,7 +132,7 @@ Folder and overview: [lessons/5-domain5-governance/](lessons/5-domain5-governanc
 | 5.1 | Risks, limitations and failure modes of LLM systems | Identify risks, limitations, and failure modes | ⬜ |
 | 5.2 | Guardrails and safety controls (incl. prompt injection) | Implement guardrails and safety controls | ⬜ |
 | 5.3 | Human-in-the-loop validation | Apply human-in-the-loop validation strategies | ⬜ |
-| 5.4 | Compliance: GDPR, HIPAA, FedRAMP for architects | Ensure compliance with regulations | ⬜ |
+| 5.4 | Compliance: GDPR, HIPAA, FedRAMP (Federal Risk and Authorization Management Program) for architects | Ensure compliance with regulations | ⬜ |
 | 5.5 | Ethical AI: bias, fairness, transparency | Address ethical AI considerations | ⬜ |
 | 5.R | Domain 5 review quiz | all D5 | ⬜ |
 
@@ -147,7 +152,7 @@ Folder and overview: [lessons/7-domain7-dev-productivity/](lessons/7-domain7-dev
 | # | Lesson | Official objective | Status |
 |---|---|---|---|
 | 7.1 | Configuring Claude Code for teams | Configure Claude tools and environments for teams | ⬜ |
-| 7.2 | AI-assisted developer workflows (CI, headless, sub-agents) | Improve developer workflows | ⬜ |
+| 7.2 | AI-assisted developer workflows: CI (Continuous Integration), headless mode, sub-agents | Improve developer workflows | ⬜ |
 | 7.3 | Debugging and operational issue resolution | Support debugging and operational issues | ⬜ |
 | 7.R | Domain 7 review quiz | all D7 | ⬜ |
 
@@ -170,3 +175,4 @@ Folder and overview: [lessons/8-final/](lessons/8-final/README.md)
 - Background at start: no Claude API, RAG, or production LLM experience.
 - Study time: about 1 hour per session.
 - Weak areas found so far: (to be filled after quizzes)
+

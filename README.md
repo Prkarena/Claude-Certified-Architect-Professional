@@ -1,7 +1,7 @@
 # Learn Claude Solution Architecture (CCAR-P Prep), Step by Step
 
 A free, read-in-order course for the **Claude Certified Architect – Professional (CCAR-P)** exam.
-It assumes no prior experience with Claude or LLMs.
+It assumes no prior experience with Claude or LLMs (Large Language Models).
 
 Every lesson has:
 - plain-language concepts
@@ -9,6 +9,9 @@ Every lesson has:
 - a **worked solution** showing how an architect reasons through the trade-offs
 - optional runnable Python labs
 - original **exam-style questions** with explained answers
+
+Every short form, such as SLA (Service Level Agreement), RAG (Retrieval-Augmented Generation) or API (Application Programming Interface), is spelled out the first time it appears in a lesson.
+Each lesson ends with a table of the abbreviations it uses, and [GLOSSARY.md](GLOSSARY.md) lists them all.
 
 ## Start here
 1. Read [lessons/0-start-here.md](lessons/0-start-here.md).
@@ -32,3 +35,4 @@ This is an independent study resource, not affiliated with Anthropic. Practice q
 and are not taken from the real exam. Always check the official
 [CCAR-P exam guide](https://github.com/sarveshtalele/claude-architect-exam-guide/tree/main/professional)
 and [Claude docs](https://docs.claude.com) for the latest details.
+

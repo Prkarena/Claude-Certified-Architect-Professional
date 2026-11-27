@@ -3,7 +3,7 @@
 **Exam weight:** 14% (about 9 of 63 questions)
 
 ## What this phase is about
-The people side of the architect role: finding out what the business really needs, explaining trade-offs to non-technical people, agreeing SLAs, writing architecture docs, and running a project from discovery to iteration.
+The people side of the architect role: finding out what the business really needs, explaining trade-offs to non-technical people, agreeing SLAs (Service Level Agreements), writing architecture docs, and running a project from discovery to iteration.
 
 **Before this phase:** Phases 1 to 5.
 
@@ -24,4 +24,5 @@ Take the review quiz at the end of this phase. Write every wrong answer and its 
 `my-notes.md`. Aim for 80% or better before moving on.
 
 Previous: [Phase 5: Domain 5, Governance, Safety & Risk Management](../5-domain5-governance/README.md)
+
 Next: [Phase 7: Domain 7, Developer Productivity & Operational Enablement](../7-domain7-dev-productivity/README.md)
