@@ -40,10 +40,6 @@ Read the "How to think on this exam" section in [CURRICULUM.md](../CURRICULUM.md
 comes back to those rules.
 
 
-
-
-
-
 ---
 
 ## 9. Abbreviations used in this lesson

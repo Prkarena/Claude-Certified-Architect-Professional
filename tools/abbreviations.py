@@ -67,7 +67,7 @@ def pattern(short):
 def process(path):
     text = path.read_text()
     # drop any previous glossary section (it sits before the final "Next:" line)
-    text = re.sub(r"\n---\n\n" + re.escape(SECTION) + r".*?(?=\n(?:Next|Next phase):|\Z)", "\n", text, flags=re.S)
+    text = re.sub(r"\n+---\n\n" + re.escape(SECTION) + r".*?(?=\n(?:Next|Next phase):|\Z)", "\n", text, flags=re.S)
 
     lines = text.split("\n")
     in_code = False
@@ -112,7 +112,7 @@ def process(path):
             else:
                 s, (full, desc) = short, TERMS[short]
             rows.append(f"| **{s}** | {full} | {desc} |")
-        block = (f"\n---\n\n{SECTION}\n"
+        block = (f"\n\n---\n\n{SECTION}\n"
                  "| Short form | Full form | What it means |\n|---|---|---|\n" + "\n".join(rows) +
                  "\n\nAll terms: [GLOSSARY.md](" + ("../" * (len(path.relative_to(ROOT).parts) - 1)) + "GLOSSARY.md)\n")
         m = re.search(r"\n(Next|Next phase):", text)
