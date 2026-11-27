@@ -136,9 +136,15 @@ comes back to those rules.
 ## 9. Abbreviations used in this lesson
 | Short form | Full form | What it means |
 |---|---|---|
+| **A/B** | two-version comparison | Comparing two versions (A and B) on real or test traffic to see which performs better (Lesson 4.3). |
 | **API** | Application Programming Interface | A defined way for one program to call another. Your code calls Claude through the Claude API. |
 | **CCAR-P** | Claude Certified Architect – Professional | The Anthropic certification this course prepares you for. |
+| **CI** | Continuous Integration | Automatically building and testing code every time someone changes it. |
 | **D1 to D7** | Domain 1 to Domain 7 | The seven content areas of the CCAR-P exam, e.g. D2 = Claude Models, Prompting & Context Engineering. See CURRICULUM.md. |
+| **FedRAMP** | Federal Risk and Authorization Management Program | US government security approval for cloud services used by federal agencies (Lesson 5.4). |
+| **GDPR** | General Data Protection Regulation | The European Union's law on personal data: consent, minimisation, the right to erasure, and more (Lesson 5.4). |
+| **HIPAA** | Health Insurance Portability and Accountability Act | US law protecting patients' health information (Lesson 5.4). |
+| **MCP** | Model Context Protocol | An open standard for connecting AI models to tools and data sources (Lesson 2.2). |
 | **RAG** | Retrieval-Augmented Generation | Looking up relevant documents first and giving them to the model, so it answers from your data instead of memory. |
 | **SLA** | Service Level Agreement | A promise about service quality, e.g. '95% of answers in under 2 seconds' or '99.9% uptime'. Breaking it can have business or contract consequences. |
 

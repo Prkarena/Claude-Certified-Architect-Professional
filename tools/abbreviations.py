@@ -76,7 +76,14 @@ def process(path):
         if line.strip().startswith("```"):
             in_code = not in_code
             continue
-        if in_code or line.startswith(("#", "    ", "Next", "|---")):
+        if in_code or line.startswith(("#", "    ")):
+            # terms inside diagrams and code aren't expanded, but still listed in the table
+            stripped = re.sub(r"`[^`]*`", "", line)
+            for short in TERMS:
+                if pattern(short).search(stripped) and not stripped.lstrip().startswith(("import", "from", "print")):
+                    found.add(short)
+            continue
+        if line.startswith(("Next", "|---")):
             # still record terms found in code/headings for the glossary? only prose counts
             continue
         # protect inline code spans and links' URLs
