@@ -45,6 +45,13 @@ Each lesson file lives at `lessons/<phase>-domain<D>-<name>/<phase>.<n>-short-na
 - Every lesson ends with section 9, the abbreviations table. `GLOSSARY.md` at the root lists all terms.
 - How: add any new term to `TERMS` in `tools/abbreviations.py`, then run `python3 tools/abbreviations.py` after writing a lesson. It expands first uses in prose, rebuilds section 9, and rebuilds `GLOSSARY.md`. Then read the diff and fix awkward results (e.g. nested brackets).
 
+## Depth rule (learner request, always apply)
+Terse bullet points are not enough for a beginner. Use Lessons 1.3 to 1.6 as the reference style:
+- Section 2 starts with "2.0 First, some basic words" (define every new term) and a table mapping the lesson's questions/techniques to sections.
+- Each concept follows: **the idea** (plain words + an everyday comparison) → **a concrete example** (often weak vs strong) → **what goes wrong without it** → **trade-offs / when to use it**.
+- Use tables for "symptom → cause → fix" and "part → what it does".
+- Worked solutions start with a diagnosis table linking each problem to its cause and fix, and explain why each part of the fix works.
+
 ## Quality rules
 - Accuracy first. When stating facts about Claude models, pricing, limits, or API features, verify against current official docs (docs.claude.com / anthropic.com) with web search. Prefer describing durable concepts over version numbers that change; when numbers are used, say "at time of writing" and link the source.
 - Plain, simple English. Short sentences. The reader is a beginner.

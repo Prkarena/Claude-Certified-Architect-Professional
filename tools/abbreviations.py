@@ -99,6 +99,7 @@ def process(path):
                     continue
                 m = pat.search(seg)
                 after = seg[m.end():m.end() + 2 + len(full)]
+                after = after.replace("*", "") + seg[m.end():m.end() + 6 + len(full)].replace("*", "")
                 if full.lower() in after.lower() or full.lower() in seg[:m.start()].lower()[-len(full) - 3:]:
                     expanded.add(short)
                     continue
