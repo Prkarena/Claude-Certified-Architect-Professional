@@ -49,6 +49,7 @@ Each lesson file lives at `lessons/<phase>-domain<D>-<name>/<phase>.<n>-short-na
 Terse bullet points are not enough for a beginner. Use Lessons 1.3 to 1.6 as the reference style:
 - Section 2 starts with "2.0 First, some basic words" (define every new term) and a table mapping the lesson's questions/techniques to sections.
 - Each concept follows: **the idea** (plain words + an everyday comparison) → **a concrete example** (often weak vs strong) → **what goes wrong without it** → **trade-offs / when to use it**.
+- **Every concept subsection must contain at least one concrete, realistic example** (a full prompt, code, sample output, numbers, or a before/after). Never describe a thing (e.g. "a system prompt") without showing one.
 - Use tables for "symptom → cause → fix" and "part → what it does".
 - Worked solutions start with a diagnosis table linking each problem to its cause and fix, and explain why each part of the fix works.
 
